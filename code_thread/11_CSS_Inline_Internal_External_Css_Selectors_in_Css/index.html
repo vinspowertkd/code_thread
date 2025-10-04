@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"> <!--  Charater set used is ="UTF-8" -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <title>11_CSS_Inline_Internal_External_Css_Selectors_in_Css</title> <!-- title -->
+    <link rel="icon" href="favicon.ico"> <!-- Fevicon-->
+    
+    <!--Example of External CSS-->
+    <link rel="stylesheet" href="styles.css">
+
+
+    <!--Basic Example:-->
+    <!-- <style>
+    body {
+      background-color: lightblue;   /* Page background */
+    }
+    h1 {
+      color: darkblue;              /* Heading text color */
+      text-align: center;           /* Center the text */
+    }
+    p {
+      font-size: 18px;              /* Increase text size */
+    }
+  </style>  -->
+  
+  <!--Example of Internal CSS-->
+  <!--  <style>
+    h1 {
+      color: blue;
+      text-align: center;
+    }sss
+    p {
+      font-size: 18px;
+      color: gray;
+    }
+  </style> -->
+
+
+</head>
+<body>
+  <div class="wrapper">
+
+    <!--Basic Example:-->
+      <h1>Hello, CSS!</h1>
+      <p>This is a styled paragraph.</p>
+
+  <!--Example of Inline CSS-->
+  <h1 style="color: red; background-color: greenyellow; text-align: left;">Hello World</h1>
+    
+<!--Example of Internal CSS-->
+  <h1>Hello CSS</h1>
+  <p>This is internal CSS.</p>
+
+
+  <!--Class Selector (.classname)-->
+  <p class="intro">This is styled</p>
+
+  <!--ID Selector (#idname)-->
+  <h1 id="main-heading">Hello</h1>
+
+  <h2><p>This is a paragrah under h2</p></h2>
+
+  <!--Attribute Selector-->
+  <form>
+     <label for="firstname">First Name</label>
+     <input type="text" id="firstname">
+  </form>
+
+  <!--Example of combining selectors-->
+  <div class="content">
+     <p>This is a paragraph inside div with class "content"<br>
+      This is the 2nd line of the paragraph
+     </p>
+  </div>
+
+  <ul>
+    <li>item1</li>
+    <li>item2</li>
+    <li>item3</li>
+    <li>item4</li>
+    <li>item5</li>
+    <li>item6</li>
+    <li>item7</li>
+  </ul>
+
+  <!-- :hover -->
+   <a href="https://en.wikipedia.org/wiki/A._P._J._Abdul_Kalam">this link.</a>
+   <br><br>
+
+    <button>Click Me</button>
+    
+  </div>
+    
+</body>
+</html>

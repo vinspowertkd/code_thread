@@ -1,0 +1,58 @@
+  /* font-size */
+  /* p.small { font-size: 12px; }
+    p.medium { font-size: 16px; }
+    p.large { font-size: 24px; }
+    p.relative { font-size: 2em; }  /* 2 × parent size */
+    /*p.rem { font-size: 2rem; }       2 × root size */
+    /*p.viewport { font-size: 5vw; }   scales with screen width */
+   
+    /* h1{
+    color: yellow;
+    font: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+} */
+
+/* <font-family> */
+/* h1 {
+      font-family: "Georgia", "Times New Roman", serif;
+    }
+p {
+      font-family: "Arial", "Helvetica", sans-serif;
+    }
+code {
+      font-family: "Courier New", monospace;
+    } */
+
+/* <font-weight> */
+    /* p.normal {
+      font-weight: normal;
+    }
+    p.bold {
+      font-weight: bold;
+    }
+    p.light {
+      font-weight: 300;
+    }
+    p.extra-bold {
+      font-weight: 800;
+}*/
+
+/* <font-style> */
+ /* p.normal {
+      font-style: normal;
+    }
+    p.italic {
+      font-style: italic;
+    }
+    p.oblique {
+      font-style: oblique;
+    } */
+
+    /* text  */
+    h1 {
+        color: blue;
+        text-align: center;
+        text-decoration: underline wavy;
+        text-transform: lowercase;
+        text-shadow: 4px 4px 2px red;
+    }

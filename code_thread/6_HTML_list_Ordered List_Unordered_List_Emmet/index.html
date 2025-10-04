@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8"> <!--  Charater set used is ="UTF-8" -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <title> 6. HTML list in Hindi | Ordered List | Unordered List | Emmet |</title> <!-- title -->
+    <link rel="icon" href="favicon.ico"> <!-- Fevicon-->
+</head>
+<body>
+
+    <!--Ordered List-->
+    <h3>Steps to make tea:</h3>
+<ol>
+  <li>Boil water</li>
+  <li>Add tea leaves</li>
+  <li>Add milk and sugar</li>
+  <li>Serve hot</li>
+</ol>
+
+<!--Unordered List-->
+<h3>Shopping List:</h3>
+<ul>
+  <li>Milk</li>
+  <li>Bread</li>
+  <li>Butter</li>
+</ul>
+
+<!-- Description List-->
+<h3>Web Development Terms:</h3>
+<dl>
+  <dt>HTML</dt>
+  <dd>HyperText Markup Language</dd>
+
+  <dt>CSS</dt>
+  <dd>Cascading Style Sheets</dd>
+
+  <dt>JavaScript</dt>
+  <dd>Programming language for interactivity</dd>
+</dl>
+
+
+<!--Ordered List (<ol>) Types-->
+<ol type="1">   <!-- Default: 1, 2, 3 -->
+  <li>One</li>
+  <li>Two</li>
+</ol>
+
+<ol type="A">   <!-- A, B, C -->
+  <li>Apple</li>
+  <li>Banana</li>
+</ol>
+
+<ol type="a">   <!-- a, b, c -->
+  <li>Cat</li>
+  <li>Dog</li>
+</ol>
+
+<ol type="I">   <!-- I, II, III (Roman uppercase) -->
+  <li>Chapter I</li>
+  <li>Chapter II</li>
+</ol>
+
+<ol type="i">   <!-- i, ii, iii (Roman lowercase) -->
+  <li>Point i</li>
+  <li>Point ii</li>
+</ol>
+
+
+<!--You can also use start="3" to begin numbering at a custom value-->
+<ol type="A" start="3">
+  <li>Third Item</li>
+  <li>Fourth Item</li>
+</ol>
+
+<!--If we we give the value of start as 25   in an ordered list of 5 items  and list type is upper case Alphabets-->
+  <ol type="A" start="25">
+    <li>First Item</li>
+    <li>Second Item</li>
+    <li>Third Item</li>
+    <li>Fourth Item</li>
+    <li>Fifth Item</li>
+  </ol>
+
+<!--Unordered List (<ul>) Types-->
+<ul style="list-style-type: disc;">   <!-- Default bullet -->
+  <li>Milk</li>
+  <li>Bread</li>
+</ul>
+
+<ul style="list-style-type: circle;"> <!-- Hollow circle -->
+  <li>Tea</li>
+  <li>Sugar</li>
+</ul>
+
+<ul style="list-style-type: square;"> <!-- Square bullet -->
+  <li>Pen</li>
+  <li>Pencil</li>
+</ul>
+
+<ul style="list-style-type: none;">   <!-- No bullets -->
+  <li>No bullet 1</li>
+  <li>No bullet 2</li>
+</ul>
+
+
+<!--replace the default bullets/numbers in lists Using list-style-image-->
+<ul style="list-style-image: url('check.png');">
+  <li>Home</li>
+  <li>About</li>
+  <li>Contact</li>
+</ul>
+
+<!--replace the default bullets/numbers in lists Using list-style-type: none + background image-->
+<ul style="list-style-type: none;">
+  <li style="background: url('check.png') no-repeat left center; padding-left: 25px;">
+    Task Completed
+  </li>
+  <li style="background: url('arrow.png') no-repeat left center; padding-left: 25px;">
+    Next Step
+  </li>
+</ul>
+
+<!--replace the default bullets/numbers in lists Using CSS ::before with Unicode symbols-->
+<ul style="list-style-type: none;">
+  <li style="position: relative; padding-left: 20px;">
+    <span style="position: absolute; left: 0; color: red;">★</span>
+    Custom Star Bullet
+  </li>
+  <li style="position: relative; padding-left: 20px;">
+    <span style="position: absolute; left: 0; color: green;">✔</span>
+    Custom Check Bullet
+  </li>
+</ul>
+
+
+
+</body>
+</html>

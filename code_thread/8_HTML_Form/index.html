@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> <!--  Charater set used is ="UTF-8" -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <title>8. HTML | Form </title> <!-- title -->
+    <link rel="icon" href="favicon.ico"> <!-- Fevicon-->
+</head>
+<body>
+    <div class="wrapper">
+        <!--On clicking submit button we will be redirected to https://google.com -->
+        <form action="https://google.com" target="_blank" >
+            <label for="firstname">First Name</label>
+            <input type="text" id="firstname">
+            <br>
+
+            <label for="lastname">Last Name</label>
+            <input type="text" id="lastname">
+            <br>
+
+            <label for="phonenumber">Phone No.</label>
+            <input type="number" id="phonenumber">
+            <br>
+
+            <label for="gender">Gender:</label>
+            <label for="male">Male</label>
+            <input type="radio" name="gender" id="male">
+            <label for="female">Female</label>
+            <input type="radio" name="gender" id="female">
+            <br><br>
+
+
+            <input type="submit" value="Submit">
+            <input type="reset" value="Clear">
+        </form>
+        <br><br>
+        
+        <!--Registration Form-->
+        <form action="./login.html" target="_blank" >
+            <label for="name">Name:</label>
+            <input type="text" id="name" placeholder="Enter your name">
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Enter your email id">
+            <br><br>
+
+            <label for="pass">Password:</label>
+            <input type="password" id="pass" placeholder="Enter your pssword">
+            <br><br>
+
+            <label for="emotion">Please check all the emotions that apply to you:</label>
+            <br><br>
+            <label for="angry">Angry</label>
+            <input type="checkbox" id="angry">
+            <br><br>
+
+            <label for="sad">Sad</label>
+            <input type="checkbox" id="sad">
+            <br><br>
+
+            <label for="happy">Happy</label>
+            <input type="checkbox" id="happy">
+            <br><br>
+
+            <label for="services">How satisfied were you are with our services:</label>
+            <br><br>
+            <label for="verysatisfied">Very satisfied</label>
+            <input type="radio" name="services" id="verysatisfied">
+            <br><br>
+
+            <label for="satisfied">Satisfied</label>
+            <input type="radio" name="sad" id="satisfied">
+            <br><br>
+
+            <label for="dincare">Didn't care</label>
+            <input type="radio" name="services" id="dincare">
+            <br><br>
+
+            <label for="comment">Further Comment:</label>
+            <textarea name="comment" id="comment" cols="30" rows="10">Further Comment</textarea>
+            <br><br>
+
+            <label for="photo">Bio Photo</label>
+            <input type="file" id="photo"
+            <br><br>
+
+            <label for="country">Country:</label>
+            <select name="country" id="country">
+              <option>India</option>
+              <option selected>USA</option>
+              <option>UK</option>
+            </select><br><br>
+            
+            <input type="submit" value="Submit">
+            <input type="reset" value="Clear">
+        </form>
+        <br><br>
+          
+
+        <!--Form with fieldset, legend and label -->
+        <form method="post">
+            <fieldset>
+            <legend>Do you agree to the terms?</legend> 
+            <label><input type="radio" name="radio" value="yes" />Yes</label>
+            <label><input type="radio" name="radio" value="no" />No</label>
+            </fieldset>
+        </form>
+
+    </div>
+</body>
+</html>

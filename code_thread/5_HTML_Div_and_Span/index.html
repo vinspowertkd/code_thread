@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> <!--  Charater set used is ="UTF-8" -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <title> 5. HTML Div & Span </title> <!-- title -->
+    <link rel="icon" href="favicon.ico"> <!-- Fevicon-->
+
+    <style>
+    .card {
+      background-color: lightblue;
+      border: 2px solid navy;
+      padding: 15px;
+      margin: 10px;
+      border-radius: 8px;
+    }
+
+    .highlight {
+      background-color: yellow;
+      font-weight: bold;
+    }
+  </style>
+
+   <style>
+    .highlight {
+      background-color: yellow;
+      font-weight: bold;
+    }
+    .red-text {
+      color: red;
+    }
+  </style>
+
+</head>
+<body>
+    <!--Example of a block element-->
+    <p style="border: 1px solid black;">Hello</p>
+    <p style="border: 1px solid red;">World</p>
+
+    <!--Example of an inline element-->
+    <b style="border: 1px solid blue;">This is an inline element</b>
+    <b style="border: 1px solid green;">This is another inline element</b>
+    <br><br>
+
+<!--Basic <div> -->
+<div>
+  <h2>Welcome</h2>
+  <p>This is inside a div container.</p>
+</div>
+<br>
+
+<!--Using CSS with <div>v-->
+<div style="background-color: lightblue; padding: 10px;">
+  <h3>About Me</h3>
+  <p>My name is Vinod, and I love coding!</p>
+</div>
+<br>
+
+<!--Multiple <div>s for Layout-->
+<div style="width: 30%; float: left; background: lightyellow;">
+  <h3>Left Panel</h3>
+</div>
+
+<div style="width: 70%; float: left; background: lightgreen;">
+  <h3>Main Content</h3>
+</div>
+<br><br><br><br>
+
+<!--Using <div> with a class--> 
+  <div class="card">
+    <h2>About Me</h2>
+    <p>Hello, my name is <span class="highlight">Vinod</span>.</p>
+  </div>
+
+  <div class="card">
+    <h2>My Hobbies</h2>
+    <p>I like coding, reading, and playing chess.</p>
+  </div>
+
+  <!--Example of <span> Tag-->
+  <p>
+    My favorite fruit is <span class="highlight">Mango</span> 
+    but I also like <span class="red-text">Apple</span>.
+  </p>  
+
+<!--Embedding a Website-->
+<iframe src="https://www.wikipedia.org" width="600" height="400"></iframe>
+<br>
+
+<!--Embedding a YouTube Video-->
+<iframe width="560" height="315" 
+    src="https://www.youtube.com/embed/ozHcnKkhIPQ" 
+    title="YouTube video player" 
+    frameborder="0" 
+    allowfullscreen>
+</iframe>
+<br>
+
+<!--Embedding a Google Map-->
+<iframe 
+src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3363.5101596454006!2d74.93159181046943!3d32.53922729599206!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391e9f90c864a50f%3A0x7d3aa76fe34a6b7a!2sBaba%20Sidh%20Goria%20Nath%20Ji%2C%20Swankha%20Samba!5e0!3m2!1sen!2sin!4v1755664205769!5m2!1sen!2sin" 
+width="600" 
+height="450" 
+style="border:0;" 
+allowfullscreen="" 
+loading="lazy" 
+referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+
+<!--Embedding a PDF File-->
+<iframe 
+  src="AWS Certified Cloud Practitioner certificate.pdf" 
+  width="800" 
+  height="500" 
+  style="border:1px solid black;">
+</iframe>
+
+<!--Embedding an Online PDF-->
+<iframe 
+  src="https://sist.sathyabama.ac.in/sist_coursematerial/uploads/SAUA1302.pdf"
+  width="600" 
+  height="400">
+</iframe>
+
+<!--Example of Video tag with Controls-->
+<video src="nature.mp4" width="400" height="400" controls></video>
+
+<!--Multiple Sources (for browser compatibility)-->
+<video width="500" height="300" controls poster="interstellar.jpg">
+  <source src="nature.3gp" type="video/3gp">
+  <source src="nature.webm" type="video/webm">
+  <source src="nature.mp4" type="video/mp4">  
+Your browser does not support the video tag.
+</video>
+<br>
+
+<!--Example of video tag with  Autoplay + Loop + Poster-->
+<video width="150" height="100" autoplay loop muted poster="interstellar.jpg">
+  <source src="nature.mp4" type="video/mp4">
+</video>
+<br>
+
+<!--Simple audio player-->
+<audio controls>
+  <source src="nature.mp3" type="audio/mp3">
+  Your browser does not support the audio tag.
+</audio>
+<br>
+
+<!--Autoplay + loop-->
+<audio controls autoplay loop muted>
+  <source src="nature.mp3" type="audio/mp3">
+</audio>
+<br>
+
+<!--Multiple formats for compatibility-->
+<audio controls>
+  <source src="nature.ogg" type="audio/ogg">
+  <source src="nature.mp3" type="audio/mp3">
+  Your browser does not support the audio element.
+</audio>
+<br>
+
+<!--Example of audio tag with Button + JavaScript-->
+  <!-- Hidden audio element -->
+  <audio id="myAudio">
+    <source src="nature.mp3" type="audio/mp3">
+    <source src="nature.ogg" type="audio/ogg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <!-- Button to play -->
+  <button onclick="playAudio()">▶ Play Music</button>
+  <button onclick="pauseAudio()">⏸ Pause Music</button>
+
+  <script>
+    let audio = document.getElementById("myAudio");
+
+    function playAudio() {
+      audio.play();
+    }
+
+    function pauseAudio() {
+      audio.pause();
+    }
+  </script>
+
+</body>
+</html>

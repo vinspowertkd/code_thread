@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8"> <!--  Charater set used is ="UTF-8" -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <title> 7. HTML Table</title> <!-- title -->
+    <link rel="icon" href="favicon.ico"> <!-- Fevicon-->
+
+    <style>
+        table,td,th{
+            border: 1px solid blue;
+            border-collapse: collapse;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <!--Basic Structure of a Table-->
+        <h1>Table</h1>
+    <table>
+        <tr>
+            <td>1</td>
+            <td>2</td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>5</td>
+            <td>6</td>
+        </tr>
+    </table>
+
+
+<!--Example of a table using colspan and rowspan -->
+<h1>Table</h1>
+<table>
+    <tr>
+        <td rowspan="2"></td>
+        <td colspan="2">Average</td>
+        <td rowspan="2">Red Eyes</td>
+    </tr>
+    <tr>
+        <td>height</td>
+        <td>Weight</td>
+    </tr>
+    <tr>
+        <td>Males</td>
+        <td>1.9</td>
+        <td>0.003</td>
+        <td>40%</td>
+    </tr>
+    <tr>
+        <td>Females</td>
+        <td>1.7</td>
+        <td>0.002</td>
+        <td>43%</td>
+    </tr>
+</table>
+<br><br>
+
+<!--Example of a table using <caption>, <thead>, <tbody>, <tfoot>, <th>   -->
+<table>
+    <caption>Ration</caption>
+    <colgroup>
+        <col span="2" style="background-color: red;"
+    </colgroup>
+    <thead>
+        <tr>
+            <th>Items</th>
+            <th>Price</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Rice</td>
+            <td>50</td>
+        </tr>
+        <tr>
+            <td>Oil</td>
+            <td>120</td>
+        </tr>
+        <tr>
+            <td>Dal</td>
+            <td>60</td>
+        </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+            <th>Total</th>
+            <th>230</th>
+        </tr>
+    </tfoot>
+</table>
+
+     </div>
+</body>
+</html>

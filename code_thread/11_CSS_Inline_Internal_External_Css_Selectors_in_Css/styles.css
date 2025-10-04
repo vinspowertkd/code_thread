@@ -1,0 +1,149 @@
+/*h1 {
+  color: green;
+  text-align: center;
+}
+p {
+  font-size: 20px;
+  color: darkslategray;
+}*/
+
+
+/*Universal Selector (*)
+* {
+  margin: 0;
+  padding: 0;
+}*/
+
+/*Type Selector (Element Selector)
+p {
+  color: blue;
+}*/
+
+/* Class Selector (.classname)
+.intro {
+  font-size: 20px;
+  color: green;
+}*/
+
+/*<!--ID Selector (#idname)-->
+#main-heading {
+  color: red;
+}*/
+
+/*Group Selector (,)
+h1, p {
+  text-align: center;
+}*/
+
+/*Descendant Selector (space)
+div p {
+  color: purple;
+}*/
+
+/*Child Selector (>)
+div > p {
+  color: orange;
+}*/
+
+/*Attribute Selector
+input[type="text"] {
+  border: 2px solid rgba(255, 0, 81, 0.89);
+}*/
+
+/*Example combining selectors
+div.content p {
+  font-style: italic;
+  color: rgb(10, 207, 16);
+}*/
+
+
+/* Pseudo-classes vs Pseudo-elements in CSS: */
+
+/* Pseudo-classes */
+/* :hover Link turns red when mouse hovers */
+/* a:hover {
+  color: red;  
+} */
+
+/* :focus Input gets blue border when active. */
+/* input:focus {
+  border: 4px solid blue; 
+} */
+
+/* :visited  After the link is clicked */
+ /* a:visited {
+      color: green;   
+    } */
+
+    /* First paragraph inside a container is bold */
+    /* p:first-child {
+       font-weight: bold; 
+       color:yellow; 
+    } */
+
+/*Third from the beginning*/
+/* ul li:nth-child(3){
+    color: rgb(236, 15, 41);
+} */
+
+/*first from last*/
+/* ul li:nth-last-child(1)  
+     {
+        color: rgb(236, 15, 41);
+} */
+
+/* nth-of-type(2n) → selects all even items (2, 4, 6 …). */
+/* ul li:nth-of-type(2n)  
+     {
+        color: rgb(236, 15, 41);
+} */
+
+/* :nth-of-type(3n) → selects every <li> that is a multiple of 3. */
+/* ul li:nth-of-type(3n)  
+     {
+        color: rgb(236, 15, 41);
+} */
+
+/*select every even-numbered <li> starting from the 2nd one (2, 4, 6, 8, ..) */
+/* ul li:nth-of-type(2n + 2)  
+     {
+        color: rgb(236, 15, 41);
+} */
+
+/*select every odd-numbered <li> starting from the first one(1st, 3rd, 5th, …)*/
+/* ul li:nth-of-type(2n + 1)  
+     {
+        color: rgb(236, 15, 41);
+} */
+
+/* selects elements in positions 1, 4, 7, 10, ... (every 3rd element starting from the 1st).*/
+/* ul li:nth-of-type(3n + 1)  
+     {
+        color: rgb(236, 15, 41);
+} */
+
+/* Pseudo-elements (::) */
+
+/* Make first letter large */
+/* p::first-letter {
+  font-size: 30px;  
+  color: green;
+} */
+
+/* Style only the first line */
+/* p::first-line {
+  font-weight: bold; 
+  color: coral;
+} */
+
+/* Add an icon before text */
+/* button::before {
+  content: "👉 ";   
+} */
+
+/* Adds emoji after text */
+button::after {
+  content: " 🔥";   
+}
+
+
